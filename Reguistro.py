@@ -8,15 +8,17 @@ class Reguistro:
 
 	@classmethod
 	def iniciarCompra(cls):
-		nombrep = input("Ingrese el nombre del producto")
+		print("+++++++++++++++++++++++++++++")
+		nombrep = input("Ingrese el nombre del producto: ")
 		cls.nombreproducto = nombrep
-		preciop = input("Ingrese el precio del producto ")
-		cls.precioproducto = double(preciop)
-		unidad = input("Ingrese las unidades del producto")
+		preciop = input("Ingrese el precio del producto: ")
+		cls.precioproducto = float(preciop)
+		unidad = input("Ingrese las unidades del producto: ")
 		cls.unidad = int(unidad)
-		nombrec = input("Ingrese el nombre del cliente")
+		nombrec = input("Ingrese el nombre del cliente: ")
 		cls.nombredelcliente = nombrec
-		nombrev = input("Ingrese el nombre del vendedor")
+		nombrev = input("Ingrese el nombre del vendedor: ")
 		cls.nombrevendedor = nombrev
-		fechaf = input("Ingrese la fecha")
+		fechaf = input("Ingrese la fecha: ")
 		cls.fecha = fechaf 
+		print("+++++++++++++++++++++++++++++")

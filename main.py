@@ -21,11 +21,22 @@ class main:
 			case 1:
 				atencion.atenderVenta()
 			case 2:
-				atencion.verInventario()
-			case 3:
 				atencion.verCompra()
+			case 3:
+				atencion.verInventario()
 			case _:
 				print("Error")
 menu = main()
-menu.escogerOpciones()
+i = 10
+while i != 0: 
+	menu.escogerOpciones()
+	numer = int(input(": "))
+	menu.escoger(numer)
+	i = numer
+
+
+
+
+
+
 
