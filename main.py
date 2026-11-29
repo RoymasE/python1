@@ -4,7 +4,7 @@ class main:
         pass
 
 
-    def escogeropciones(self):
+    def escogerOpciones(self):
 
        print("=============Menu==============")
        print("0) Salir") 
@@ -19,15 +19,20 @@ class main:
 
 
 
-
+    
     def escoger(self, opcion):
         atencion = at()
         match opcion:
             case 0:
               print(f"\nSaliendo......")
             case 1:
-              
+              atencion.atenderVenta()
             case 2:
-
+               atencion.verInventario()
             case 3:
+               atencion.verCompra()
+            case _:
+               print("Error")
+menu = main()
+menu.escogerOpcion()
 
