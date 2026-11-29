@@ -1,10 +1,18 @@
 import  Reguistro as rg 
 class Atencion:
-	reguistro = rg()
-	 @classmethod 
-    def atenderVenta(cls):
-		cls.reguistro.iniciarCompra()
-    def verInventario():
+      reguistro = rg()
+	
+      def verInventario():
         print("")
-    def verCompra(cls):
-       print("")
+		
+       @classmethod 
+      def atenderVenta(cls):   
+          cls.reguistro.iniciarCompra()
+    
+
+    
+    
+
+      @classmethod
+      def verCompra(cls):
+          print("")
