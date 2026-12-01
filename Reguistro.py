@@ -20,6 +20,6 @@ class Reguistro:
 		cls.nombredelcliente = nombrec
 		nombrev = input("Ingrese el nombre del vendedor: ")
 		cls.nombrevendedor = nombrev
-		fechaf = input("Ingrese la fecha: (dd/mm/yy)")
+		fechaf = input("Ingrese la fecha (dd/mm/yy): ")
 		cls.fecha = fechaf 
 		print("+++++++++++++++++++++++++++++")
