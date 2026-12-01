@@ -1,10 +1,11 @@
 class Reguistro:
-	nombreproducto = ""
+
+	nombreproducto = "No realizo una venta "
 	precioproducto = 0.0
 	unidadescompradas = 0
-	nombredelcliente = ""
-	nombrevendedor = "" 
-	fecha = ""
+	nombredelcliente = "No realizo una venta "
+	nombrevendedor = "No realizo una venta " 
+	fecha = "No realizo una venta "
 
 	@classmethod
 	def iniciarCompra(cls):
@@ -19,6 +20,6 @@ class Reguistro:
 		cls.nombredelcliente = nombrec
 		nombrev = input("Ingrese el nombre del vendedor: ")
 		cls.nombrevendedor = nombrev
-		fechaf = input("Ingrese la fecha: ")
+		fechaf = input("Ingrese la fecha: (dd/mm/yy)")
 		cls.fecha = fechaf 
 		print("+++++++++++++++++++++++++++++")
