@@ -15,7 +15,7 @@ class Reguistro:
 		preciop = input("Ingrese el precio del producto: ")
 		cls.precioproducto = float(preciop)
 		unidad = input("Ingrese las unidades del producto: ")
-		cls.unidad = int(unidad)
+		cls.unidadescompradas = int(unidad)
 		nombrec = input("Ingrese el nombre del cliente: ")
 		cls.nombredelcliente = nombrec
 		nombrev = input("Ingrese el nombre del vendedor: ")
